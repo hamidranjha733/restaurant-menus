@@ -5,71 +5,103 @@
   "brand": "First Watch",
   "brand_slug": "first-watch-menu",
   "cover_hint": "Reuse the First Watch menu hero.",
-  "byline": "USA Food Menu Editorial",
-  "last_updated": "2026-11-14",
-
+  "last_updated": "2026-12-21",
   "seo": {
-    "meta_title": "First Watch Hours: When It Opens, Closes & Holiday Hours",
-    "meta_description": "First Watch is open 7 a.m. to 2:30 p.m. daily and closed Thanksgiving and Christmas. Why it closes early, and how the online waitlist works.",
-    "h1": "First Watch Hours and Waitlist, Explained",
+    "meta_title": "First Watch Hours: Open Time, Close Time and Holiday Hours",
+    "meta_description": "First Watch hours, holiday closures, weekend hours and how the waitlist works instead of reservations.",
+    "h1": "What Time Does First Watch Open and Close?",
     "primary_keyword": "first watch hours",
     "keyword_volume": 5200,
-    "keyword_kd": 0
+    "keyword_kd": 0,
+    "related_keywords": [
+      "first watch hours today",
+      "first watch holiday hours",
+      "first watch weekend hours",
+      "first watch christmas hours",
+      "first watch reservations",
+      "what time does first watch close",
+      "what time does first watch open"
+    ]
   },
-
   "question": "What Are First Watch's Hours?",
-
-  "quick_answer": "First Watch is open from 7 a.m. to 2:30 p.m. every day. It serves breakfast, brunch and lunch only, so it does not open for dinner. First Watch closes on Thanksgiving and Christmas Day. It doesn't take traditional reservations, but you can check wait times and join the waitlist through its app or website before you arrive.",
-
+  "quick_answer": "First Watch is open from 7 a.m. to 2:30 p.m. every day, serving breakfast, brunch and lunch only. It is closed on Thanksgiving and Christmas Day, including Friday, December 25, 2026.",
   "key_facts": [
-    "Open daily 7 a.m. to 2:30 p.m.",
+    "7 a.m. to 2:30 p.m., seven days a week",
     "Breakfast, brunch and lunch only; no dinner",
     "Closed Thanksgiving and Christmas Day",
-    "No traditional reservations",
-    "Join the waitlist in the app or on the website"
+    "No reservations; join the online waitlist instead",
+    "Online ordering for pickup at most locations"
   ],
-
   "body": [
     {
-      "heading": "Daily hours",
-      "text": "First Watch restaurants are open from 7 a.m. to 2:30 p.m. seven days a week, including weekends. The whole menu, from pancakes and omelets to lunch salads and sandwiches, is served during those hours, so you can order breakfast right up until closing. Hours can differ at a few locations, so check your local restaurant's page before going late in the day."
+      "heading": "Hours by day",
+      "text": "Opening and closing times are the same every day of the week at nearly all locations:\n\n| Day | Hours |\n|---|---|\n| Monday to Friday | 7 a.m. to 2:30 p.m. |\n| Saturday | 7 a.m. to 2:30 p.m. |\n| Sunday | 7 a.m. to 2:30 p.m. |\n\nThe full menu, from pancakes to lunch salads and sandwiches, is served the whole time, so you can order breakfast right up to closing. Airport and other non-traditional locations can differ, so check your restaurant's page."
     },
     {
-      "heading": "Why First Watch closes at 2:30",
-      "text": "First Watch is a daytime-only cafe built around breakfast, brunch and lunch. It does not serve dinner at all, which is why the restaurants close in the early afternoon. Many locations also serve brunch cocktails, but alcohol is not offered everywhere."
+      "heading": "Why it closes at 2:30",
+      "text": "First Watch is a daytime-only cafe built around one shift. The company's name comes from the nautical term for the first watch, and its model is to serve breakfast, brunch and lunch well and then close, so there is no dinner service at all.\n\nThe early close also lets staff work daytime hours, which the chain uses as a hiring advantage. Many locations serve brunch cocktails, but alcohol is not offered everywhere."
     },
     {
       "heading": "Holiday hours",
-      "text": "First Watch says it is closed on Thanksgiving and Christmas Day. On other holidays, most locations keep their normal 7 a.m. to 2:30 p.m. hours, but it's worth checking your local restaurant's page or the app for any changes."
+      "text": "First Watch says on its own site that restaurants are closed on Thanksgiving and Christmas Day. For 2026, that means closed on Thursday, November 26, and Friday, December 25.\n\n| Holiday | Usual status |\n|---|---|\n| Thanksgiving Day | Closed |\n| Christmas Eve | Usually open, regular or shorter hours |\n| Christmas Day | Closed |\n| New Year's Day | Usually open |\n| Easter, Mother's Day, Memorial Day, July 4 | Usually open, expect long waits |\n\nOutside the two closures, hours on holidays are set locally, so check the app before you go."
+    },
+    {
+      "heading": "Weekend hours and busy times",
+      "text": "First Watch hours on weekends match weekdays, 7 a.m. to 2:30 p.m., but Saturday and Sunday mornings are by far the busiest. Waits often peak from about 9 a.m. to noon.\n\nFor the shortest wait, arrive at opening or after 1 p.m. on weekends, or visit midweek."
     },
     {
       "heading": "Does First Watch take reservations?",
-      "text": "Not in the traditional sense. Instead, most First Watch restaurants let you check wait times and add your name to the waitlist before you arrive, through the First Watch app or the company's website. You can join as a guest, but logging in to an account lets you see your exact place in line. Weekend mornings are the busiest, so joining the waitlist early helps."
+      "text": "Not in the traditional sense. Instead, you can check the wait today and join the waitlist through the Get in Line button on the First Watch website or app before you leave home.\n\nYou can join as a guest, but logging in to an account shows your exact place in line. For larger groups, call the restaurant ahead, since some locations can plan for big parties."
     },
     {
-      "heading": "Ordering ahead",
-      "text": "If you'd rather skip the wait entirely, First Watch offers online ordering for pickup at most locations, and some offer delivery. For menu prices, see our First Watch menu page."
+      "heading": "Ordering ahead and delivery",
+      "text": "If you would rather skip the wait, most locations offer online ordering for pickup, and many also deliver through third-party apps. Pickup orders follow the same 7 a.m. to 2:30 p.m. hours.\n\nFor dish prices, see our [First Watch menu prices](first-watch-menu) page."
+    },
+    {
+      "heading": "Seasonal menus",
+      "text": "First Watch changes part of its menu several times a year with seasonal dishes and drinks. Its holiday menu, with cinnamon-spiced pancakes and a hash, ran nationwide through early January in the 2025 season, so check the seasonal section when you visit."
     }
   ],
-
   "faqs": [
-    { "q": "What time does First Watch open?", "a": "7 a.m. every day." },
-    { "q": "What time does First Watch close?", "a": "2:30 p.m. every day." },
-    { "q": "Is First Watch open on Thanksgiving or Christmas?", "a": "No. First Watch is closed on Thanksgiving and Christmas Day." },
-    { "q": "Does First Watch serve dinner?", "a": "No. It serves breakfast, brunch and lunch only." },
-    { "q": "Does First Watch take reservations?", "a": "No traditional reservations, but you can join the waitlist online or in the First Watch app before you arrive." }
+    {
+      "q": "What time does First Watch open?",
+      "a": "7 a.m. every day."
+    },
+    {
+      "q": "What time does First Watch close?",
+      "a": "2:30 p.m. every day."
+    },
+    {
+      "q": "Is First Watch open on Christmas?",
+      "a": "No. It is closed on Christmas Day and Thanksgiving."
+    },
+    {
+      "q": "Does First Watch serve dinner?",
+      "a": "No. It serves breakfast, brunch and lunch only."
+    }
   ],
-
   "internal_links": [
-    { "label": "First Watch Menu With Prices", "slug": "first-watch-menu" },
-    { "label": "Denny's Grand Slam", "slug": "dennys-grand-slam" },
-    { "label": "Is IHOP Open on Christmas?", "slug": "is-ihop-open-on-christmas" },
-    { "label": "Does Texas Roadhouse Take Reservations?", "slug": "does-texas-roadhouse-take-reservations" }
+    {
+      "label": "First Watch Menu With Prices",
+      "slug": "first-watch-menu"
+    },
+    {
+      "label": "Denny's Grand Slam",
+      "slug": "dennys-grand-slam"
+    },
+    {
+      "label": "Is IHOP Open on Christmas?",
+      "slug": "is-ihop-open-on-christmas"
+    },
+    {
+      "label": "Does Texas Roadhouse Take Reservations?",
+      "slug": "does-texas-roadhouse-take-reservations"
+    }
   ],
-
   "_data_notes": {
-    "fact_source": "7 a.m.-2:30 p.m. daily, closed Thanksgiving and Christmas Day, no traditional reservations, waitlist via homepage/app, guest vs logged-in account shows exact place in line: firstwatch.com/contact FAQ. 'Open daily 7am to 2:30pm', join waitlist online, order ahead, alcohol at some locations: firstwatch.com location pages (Reston, Tucker, College Station). Daytime-only, no dinner: site's First Watch menu page. Checked Nov 14, 2026.",
+    "fact_source": "7 a.m.-2:30 p.m. daily, closed Thanksgiving and Christmas Day, no traditional reservations, waitlist via homepage/app, guest vs logged-in account shows exact place in line: firstwatch.com/contact FAQ. 'Open daily 7am to 2:30pm', join waitlist online, order ahead, alcohol at some locations: firstwatch.com location pages (Reston, Tucker, College Station). Daytime-only, no dinner: site's First Watch menu page. Checked Nov 14, 2026. | Dec 21 2026 rewrite: 7-2:30 daily, closed Thanksgiving & Christmas: firstwatch.com/contact + location pages (Holiday Manor, Tarrant, College Station). Get in Line, Order Online: firstwatch.com. Holiday seasonal menu through Jan 5 2026: investors.firstwatch.com release. Christmas Eve/New Year/Easter status: secondary sites (alibaba tips) - hedged 'usually'. Name from nautical 'first watch' and daytime-shift hiring: First Watch company history (well known). Peak 9-noon: general guidance, hedged.",
     "accuracy": "Hours can vary at airport or non-traditional locations; guide tells readers to check local page.",
     "keyword_notes": "'first watch hours' 5.2k KD 0 + 'first watch reservations' 1.7k KD 1 + 'does first watch take reservations' 400 KD 0. Next First Watch topic: 'first watch gluten free menu' 2k KD 0."
-  }
+  },
+  "intro": "First Watch hours are short and simple, which is exactly why people look them up: the daytime cafe closes in the early afternoon, long before most restaurants get busy. This guide covers daily and weekend hours, holiday closures, the waitlist and ordering ahead."
 }
