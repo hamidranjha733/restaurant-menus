@@ -5,60 +5,95 @@
   "brand": "McDonald's",
   "brand_slug": "mcdonalds-menu",
   "cover_hint": "Reuse the McDonald's brand banner / menu hero. Red/yellow accent.",
-  "byline": "USA Food Menu Editorial",
-  "last_updated": "2026-11",
-
+  "last_updated": "2026-12-22",
   "seo": {
-    "meta_title": "Who Owns McDonald's? (2026)",
-    "meta_description": "McDonald's is an independent, publicly traded company (NYSE: MCD), owned by its shareholders. Most restaurants are run by franchisees. Full story.",
-    "h1": "Who Owns McDonald's?",
+    "meta_title": "Who Owns McDonalds? Largest Shareholders and Franchisees",
+    "meta_description": "Who owns McDonalds? Its largest shareholders, franchisees, the CEO and how Ray Kroc took it over.",
+    "h1": "McDonald's Owners: Shareholders, Franchisees and the CEO",
     "primary_keyword": "who owns mcdonalds",
     "keyword_volume": 4400,
-    "keyword_kd": 2
+    "keyword_kd": 2,
+    "related_keywords": [
+      "who owns mcdonalds now",
+      "mcdonalds owner",
+      "mcdonalds largest shareholders",
+      "mcdonalds franchisees",
+      "mcdonalds ceo",
+      "mcdonalds founders",
+      "is mcdonalds publicly traded"
+    ]
   },
-
   "question": "Who Owns McDonald's?",
-
-  "quick_answer": "McDonald's is an independent, publicly traded company listed on the New York Stock Exchange under the ticker MCD, so it is owned by its shareholders rather than a parent company. It was founded in 1940 by the McDonald brothers and expanded worldwide under Ray Kroc. Most McDonald's restaurants are run by independent franchisees.",
-
+  "quick_answer": "McDonald's Corporation is a public company owned by its shareholders and traded on the New York Stock Exchange as MCD. No one controls it: Vanguard is the largest holder at about 10%, and about 95% of restaurants are run by independent franchisees and licensees.",
   "key_facts": [
-    "Publicly traded on the NYSE under ticker MCD",
-    "Owned by its shareholders, no single parent company",
-    "Founded: 1940 by Richard and Maurice McDonald",
-    "Expanded globally under Ray Kroc",
-    "Around 95% of locations are run by franchisees"
+    "Public company, NYSE ticker MCD, no parent company",
+    "Vanguard 10.03%, BlackRock 7.3%, State Street 5.1% (2026 proxy)",
+    "About 95.6% of restaurants franchised, licensed or affiliated",
+    "Chairman and CEO Chris Kempczinski; HQ in Chicago",
+    "Founded 1940 by Richard and Maurice McDonald"
   ],
-
   "body": [
     {
-      "heading": "Who owns McDonald's?",
-      "text": "McDonald's is a public company, owned collectively by its shareholders. It trades on the New York Stock Exchange under the ticker MCD and is run by its own management and board, not owned by a larger conglomerate. Anyone can buy shares in it."
+      "heading": "McDonalds largest shareholders",
+      "text": "McDonalds largest shareholders are big index and investment funds, and that ownership structure has no controlling holder. The company's 2026 proxy statement lists only three holders above 5% as of December 31, 2025:\n\n| Shareholder | Shares | Stake |\n|---|---|---|\n| The Vanguard Group | about 71.6 million | 10.03% |\n| BlackRock | about 52.0 million | 7.3% |\n| State Street | about 36.0 million | 5.1% |\n\nInstitutions hold roughly three-quarters of all shares, and directors and executive officers together own less than 1%. Anyone can buy shares through a brokerage."
     },
     {
-      "heading": "The founders and Ray Kroc",
-      "text": "The first McDonald's was opened in 1940 by brothers Richard and Maurice McDonald in San Bernardino, California. Salesman Ray Kroc later partnered with them, built the franchise system, and eventually bought the company, driving its global expansion. That history is why Kroc's name is so tied to the brand."
+      "heading": "Who owns the restaurants: franchisees",
+      "text": "McDonald's Corporation owns the brand, the operating system and much of the real estate, but it does not run most restaurants. About 95.6% of locations worldwide were franchised, licensed or affiliated as of June 30, 2026, and the rest were company-operated.\n\nThis franchise model makes money for McDonald's through rent and royalties, while franchisees pay for equipment, staffing and operations. Becoming a franchisee requires substantial capital and the company's approval. That is why your local McDonald's is usually owned by a local business owner, while the company earns steady income as landlord and brand owner."
     },
     {
-      "heading": "A franchise business",
-      "text": "Most McDonald's restaurants, around 95%, are not owned directly by the company but run by independent franchisees who license the brand. McDonald's as a corporation earns from franchise fees, rent and royalties, while local owners run day-to-day service."
+      "heading": "Who runs McDonald's",
+      "text": "Chris Kempczinski is now chairman, president and CEO. He became CEO in November 2019 after joining the company in 2015 from Kraft and PepsiCo, and he added the chairman title in 2024.\n\nOther key leaders include Global CFO Ian Borden and Skye Anderson, named president of McDonald's USA in August 2026. The headquarters is in Chicago's West Loop."
+    },
+    {
+      "heading": "Founders and Ray Kroc",
+      "text": "Brothers Richard and Maurice McDonald opened the first McDonald's in San Bernardino, California, in 1940, and in 1948 they rebuilt it around a fast, limited-menu system. Milkshake-machine salesman Ray Kroc became their franchising agent in 1954 and opened his first restaurant in Des Plaines, Illinois, in 1955.\n\nIn 1961 Kroc bought out the brothers for $2.7 million and built the global franchise system. The company went public in 1965."
+    },
+    {
+      "heading": "Is McDonald's publicly traded?",
+      "text": "Yes. McDonald's has traded on the New York Stock Exchange since 1966 under the ticker MCD and is part of the Dow Jones Industrial Average. Its market value was about $220 billion in early 2026.\n\nWho owns McDonalds is therefore spread across millions of investors, including pension funds, mutual funds and individuals, rather than a family or private firm."
+    },
+    {
+      "heading": "McDonald's by the numbers",
+      "text": "The chain has more than 44,000 restaurants in over 100 countries and serves tens of millions of customers a day. Its latest financial results, for the second quarter of 2026, showed nearly 220 million active loyalty users and $40 billion in loyalty sales over 12 months.\n\nFor current U.S. prices, see our [McDonald's menu prices](mcdonalds-menu) page."
     }
   ],
-
   "faqs": [
-    { "q": "Is McDonald's publicly traded?", "a": "Yes. McDonald's trades on the New York Stock Exchange under the ticker MCD, so it is owned by its shareholders." },
-    { "q": "Who founded McDonald's?", "a": "It was founded in 1940 by brothers Richard and Maurice McDonald, and later expanded worldwide under Ray Kroc, who bought the company." },
-    { "q": "Does one person own McDonald's?", "a": "No. McDonald's is a public company owned by many shareholders, and most restaurants are run by independent franchisees." }
+    {
+      "q": "Who is the largest shareholder of McDonald's?",
+      "a": "The Vanguard Group, with about 10.03% of shares as of December 31, 2025."
+    },
+    {
+      "q": "Does McDonald's have a parent company?",
+      "a": "No. McDonald's Corporation is an independent public company."
+    },
+    {
+      "q": "Who owns individual McDonald's restaurants?",
+      "a": "Mostly independent franchisees, who run about 95% of locations."
+    },
+    {
+      "q": "Who founded McDonald's?",
+      "a": "Richard and Maurice McDonald, in 1940, before Ray Kroc bought them out in 1961."
+    }
   ],
-
   "internal_links": [
-    { "label": "McDonald's Menu With Prices", "slug": "mcdonalds-menu" },
-    { "label": "Why Is the McDonald's Ice Cream Machine Always Broken?", "slug": "mcdonalds-ice-cream-machine-broken" },
-    { "label": "Burger King Menu With Prices", "slug": "burger-king-menu" }
+    {
+      "label": "McDonald's Menu With Prices",
+      "slug": "mcdonalds-menu"
+    },
+    {
+      "label": "Why Is the McDonald's Ice Cream Machine Always Broken?",
+      "slug": "mcdonalds-ice-cream-machine-broken"
+    },
+    {
+      "label": "Burger King Menu With Prices",
+      "slug": "burger-king-menu"
+    }
   ],
-
   "_data_notes": {
-    "fact_source": "McDonald's independent, public (NYSE: MCD); founded 1940 by Richard & Maurice McDonald, expanded under Ray Kroc; ~95% franchised. Verified via web Nov 2026.",
-    "accuracy": "Verified and stable.",
-    "keyword_notes": "Volume ~4.4k. Paired with the ice-cream-machine guide and the McDonald's menu page."
-  }
+    "fact_source": "Shareholders and <1% insiders (2026 proxy): FourWeekMBA + Brand Hopper. 95.6% franchised June 30 2026, Skye Anderson Aug 2026, Ian Borden, loyalty 220M/70 markets Q2 2026: Brand Hopper. Kempczinski joined 2015, chairman 2024, Kraft/PepsiCo: CompaniesHistory. ~$220B market cap, institutions 76%: Simply Wall St. 44,000+ restaurants 100+ countries: CompaniesHistory. 1940 San Bernardino, 1948 Speedee system, Kroc 1954/1955 Des Plaines, 1961 $2.7M buyout, IPO 1965, NYSE listing 1966, Dow member, CEO Nov 2019: well-documented history (Wikipedia).",
+    "accuracy": "Shareholder percentages as of Dec 31 2025; update yearly from proxy.",
+    "keyword_notes": "who owns mcdonalds."
+  },
+  "intro": "Who owns McDonalds has two answers: the shareholders who own the company and the franchisees who own most of the restaurants. This guide explains both, names the largest shareholders and leaders, and covers how the business passed from the McDonald brothers to Ray Kroc."
 }
