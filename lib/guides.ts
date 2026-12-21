@@ -26,7 +26,6 @@ function validate(g: Guide, file: string): string[] {
   need(g.brand, "brand is required");
   need(typeof g.brand_slug === "string", 'brand_slug is required ("" if the brand has no menu page)');
   if (g.brand_slug) need(SLUG_RE.test(g.brand_slug), "brand_slug must be lowercase-kebab-case");
-  need(g.byline, "byline is required");
   need(DATE_RE.test(g.last_updated ?? ""), "last_updated must be YYYY-MM or YYYY-MM-DD");
   need(g.seo?.meta_title && g.seo.meta_title.length <= 60, `seo.meta_title must be 1-60 chars (is ${g.seo?.meta_title?.length ?? 0})`);
   need(
@@ -35,6 +34,7 @@ function validate(g: Guide, file: string): string[] {
   );
   need(g.seo?.h1, "seo.h1 is required");
   need(g.quick_answer, "quick_answer is required");
+  if (g.intro !== undefined) need(typeof g.intro === "string" && g.intro, "intro must be text");
   need(Array.isArray(g.body) && g.body.length > 0, "body must have at least one section");
   for (const s of g.body ?? []) need(s.heading && s.text, "every body section needs heading and text");
   for (const f of g.faqs ?? []) need(f.q && f.a, "every FAQ needs q and a");
@@ -86,3 +86,20 @@ export function resolveGuideLinks(guide: Guide): { label: string; href: string }
     return [];
   });
 }
+
+/** Resolves a slug used in a "[anchor](slug)" link inside guide text. */
+export function linkHref(slug: string): string | undefined {
+  if (FEATURE_LINKS[slug]) return FEATURE_LINKS[slug];
+  if (getBrand(slug)) return brandPath(slug);
+  if (getGuides().some((g) => g.slug === slug)) return guidePath(slug);
+  return undefined;
+}
+
+export const sectionId = (heading: string) =>
+  heading
+    .toLowerCase()
+    .replace(/[’']/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+
+export const guideByline = (g: Guide, siteName: string) => g.byline || `${siteName} Editorial`;

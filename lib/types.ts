@@ -107,7 +107,8 @@ export interface Guide {
   brand_slug: string;
   /** Editorial note about the cover; never rendered. */
   cover_hint?: string;
-  byline: string;
+  /** Optional override; the page shows "<SITE_NAME> Editorial" when empty. */
+  byline?: string;
   /** "YYYY-MM" or "YYYY-MM-DD" */
   last_updated: string;
   seo: {
@@ -117,11 +118,20 @@ export interface Guide {
     primary_keyword?: string;
     keyword_volume?: number;
     keyword_kd?: number;
+    /** Related keywords in priority order, used for the SEO check; never rendered. */
+    related_keywords?: string[];
   };
   question: string;
+  /** Opening paragraph shown under the H1, before the quick answer. */
+  intro?: string;
   quick_answer: string;
   key_facts?: string[];
-  body: { heading: string; text: string }[];
+  /**
+   * Section text is light markup: blank lines split paragraphs; "### " starts a sub-heading; "- " bullets;
+   * "1. " numbered steps; "| a | b |" table rows (first row is the header); "**bold**";
+   * "[anchor](slug)" links to a brand menu page or guide by slug (the build fails if the slug does not exist).
+   */
+  body: { heading: string; id?: string; text: string }[];
   faqs?: Faq[];
   /** Links to brand menu pages, other guides or "calorie-calculator" by slug. Ones that do not exist yet are skipped until they do. */
   internal_links?: { label: string; slug: string }[];

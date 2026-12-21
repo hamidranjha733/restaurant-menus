@@ -3,7 +3,8 @@ import { SITE_NAME, DOMAIN } from "@/site.config";
 import { Breadcrumbs, JsonLd } from "@/components/Layout";
 import { GuideList } from "@/components/GuideList";
 import { brandPath, getBrand } from "@/lib/brands";
-import { GUIDES_BASE, getGuide, getGuides, guidePath, resolveGuideLinks } from "@/lib/guides";
+import { GUIDES_BASE, getGuide, getGuides, guideByline, guidePath, resolveGuideLinks, sectionId } from "@/lib/guides";
+import { RichText } from "@/components/RichText";
 import { absoluteUrl, breadcrumbJsonLd, formatDate, pageMetadata } from "@/lib/seo";
 import type { Guide } from "@/lib/types";
 
@@ -39,7 +40,7 @@ function guideJsonLd(g: Guide) {
       url,
       inLanguage: "en-US",
       dateModified: g.last_updated,
-      author: { "@type": "Organization", name: g.byline },
+      author: { "@type": "Organization", name: guideByline(g, SITE_NAME) },
       publisher: { "@type": "Organization", name: SITE_NAME, url: `${DOMAIN}/` },
       about: { "@type": "Organization", name: g.brand },
       ...(g.brand_slug && getBrand(g.brand_slug) ? { mentions: { "@type": "WebPage", url: absoluteUrl(brandPath(g.brand_slug)) } } : {}),
@@ -68,7 +69,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const crumbs = crumbsFor(guide);
   const meta = (
     <p className="meta">
-      <span className="guide-eyebrow">{guide.category}</span> · By {guide.byline} · Updated{" "}
+      <span className="guide-eyebrow">{guide.category}</span> · By {guideByline(guide, SITE_NAME)} · Updated{" "}
       <time dateTime={guide.last_updated}>{formatDate(guide.last_updated)}</time>
     </p>
   );
@@ -100,9 +101,15 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         </>
       )}
 
+      {guide.intro ? (
+        <div className="guide-intro">
+          <RichText text={guide.intro} where={`${guide.slug} intro`} />
+        </div>
+      ) : null}
+
       <aside className="callout quick-answer" aria-label="Quick answer">
         <p className="callout-label">Quick answer</p>
-        <p>{guide.quick_answer}</p>
+        <RichText text={guide.quick_answer} where={`${guide.slug} quick_answer`} />
       </aside>
 
       {guide.key_facts?.length ? (
@@ -116,12 +123,15 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         </section>
       ) : null}
 
-      {guide.body.map((s, i) => (
-        <section key={s.heading} aria-labelledby={`part-${i + 1}`}>
-          <h2 id={`part-${i + 1}`}>{s.heading}</h2>
-          <p>{s.text}</p>
-        </section>
-      ))}
+      {guide.body.map((s) => {
+        const id = s.id || sectionId(s.heading);
+        return (
+          <section key={id} aria-labelledby={id}>
+            <h2 id={id}>{s.heading}</h2>
+            <RichText text={s.text} where={`${guide.slug} "${s.heading}"`} />
+          </section>
+        );
+      })}
 
       {guide.faqs?.length ? (
         <section aria-labelledby="faq">
@@ -130,7 +140,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             {guide.faqs.map((f) => (
               <div key={f.q}>
                 <h3>{f.q}</h3>
-                <p>{f.a}</p>
+                <RichText text={f.a} where={`${guide.slug} FAQ`} />
               </div>
             ))}
           </div>
