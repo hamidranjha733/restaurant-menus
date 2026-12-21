@@ -5,60 +5,94 @@
   "brand": "McDonald's",
   "brand_slug": "mcdonalds-menu",
   "cover_hint": "Reuse the McDonald's brand banner / menu hero. Red/yellow accent.",
-  "byline": "USA Food Menu Editorial",
-  "last_updated": "2026-11",
-
+  "last_updated": "2026-12-21",
   "seo": {
-    "meta_title": "Why Is the McDonald's Ice Cream Machine Always Broken?",
-    "meta_description": "McDonald's ice cream machines often show as 'down' because of long cleaning cycles and complex repairs. Here's the real reason behind the meme.",
+    "meta_title": "Why Is the McDonalds Ice Cream Machine Always Broken?",
+    "meta_description": "Why is the McDonalds ice cream machine always broken? Cleaning cycles, repair rules and fixes.",
     "h1": "Why Is the McDonald's Ice Cream Machine Always Broken?",
     "primary_keyword": "why is the mcdonalds ice cream machine always broken",
     "keyword_volume": 6600,
-    "keyword_kd": 2
+    "keyword_kd": 2,
+    "related_keywords": [
+      "mcdonalds ice cream machine broken reason",
+      "mcdonalds ice cream machine cleaning cycle",
+      "mcdonalds ice cream machine repair",
+      "mcdonalds ice cream machine tracker",
+      "mcdonalds ice cream machine fixed",
+      "taylor ice cream machine mcdonalds"
+    ]
   },
-
   "question": "Why Is the McDonald's Ice Cream Machine Always Broken?",
-
-  "quick_answer": "McDonald's ice cream machines are often 'down' mainly because of their long, complicated cleaning cycle and tricky repairs, not because they are truly broken most of the time. The machines run an hours-long automated heat-cleaning cycle, and if anything goes wrong during it, the machine locks until it is fixed or reset. Hard-to-read error messages and specialized repair rules have made the problem famous online.",
-
+  "quick_answer": "Most of the time the machine is not truly broken. It is running or stuck after a long nightly heat-cleaning cycle, and for decades only the manufacturer, Taylor, was allowed to diagnose and repair it, so a fault could keep it down for days.",
   "key_facts": [
-    "The machines run a long automated heat-cleaning cycle (often done overnight)",
-    "If the cycle fails, the machine locks until reset or serviced",
-    "Error messages are hard to interpret, so staff often cannot fix it fast",
-    "Repairs were historically restricted to specialized technicians",
-    "It became a long-running internet meme"
+    "Taylor has supplied McDonald's ice cream machines since 1956",
+    "The Taylor C602 is used in more than 13,000 U.S. restaurants",
+    "Machines heat the mix to about 151°F daily to kill bacteria",
+    "About 10% to 15% of machines are down at a given time, per McBroken data",
+    "A 2024 copyright exemption now allows third-party repairs"
   ],
-
   "body": [
     {
-      "heading": "The cleaning cycle is the main culprit",
-      "text": "The soft-serve machines run a lengthy automated heat-cleaning cycle to keep the dairy mix safe, and it can take hours, often run overnight. During that cycle the machine cannot serve, and if the cycle is interrupted or fails partway, the machine can lock itself until it is reset or serviced. So a lot of 'broken' machines are really mid-cleaning or stuck after a failed cycle."
+      "heading": "The cleaning cycle is the main reason",
+      "text": "To keep the dairy mix safe, the machines run an automated heat-treatment cycle every night, warming the mix to about 151°F and then cooling it again. The process can take around four hours, and the machine cannot serve while it runs.\n\nIf anything goes wrong partway through, such as a temperature that is slightly off or a part that is not seated properly, the machine locks itself. Staff then see the classic answer: the machine is down."
     },
     {
-      "heading": "Hard to diagnose and repair",
-      "text": "The machines are known for confusing error codes that are hard for restaurant staff to understand. For a long time, repairs and certain settings were restricted to specialized technicians, so a store often had to wait for service rather than fixing the machine themselves. That delay is a big reason a machine can be unavailable for a while."
+      "heading": "Confusing error codes and restricted repairs",
+      "text": "Taylor has made McDonald's soft-serve machines since 1956, and the Taylor C602 sits in more than 13,000 U.S. restaurants, according to Wired. Its error messages are notoriously hard to read, and for years Taylor was the only company allowed to diagnose and fix it.\n\nThat meant franchisees often waited for a Taylor technician. Some reported waits of days or longer, while iFixit's teardown found the machine full of parts that would be easy to replace with the right access."
     },
     {
-      "heading": "Why it became a meme",
-      "text": "Because the machines went down so often and so unpredictably, 'the McDonald's ice cream machine is broken' turned into a widely shared internet joke, even inspiring websites that track which locations have working machines. The attention also led to broader debates about repair rules. McDonald's and its suppliers have since worked on making the machines easier to maintain."
+      "heading": "The Kytch fight and the FTC",
+      "text": "In 2019, two entrepreneurs built Kytch, a small device that read the machine's hidden diagnostic data and told staff what was wrong. McDonald's later warned franchisees against using it and promoted Taylor's own tool, and Kytch sued both companies.\n\nThe saga drew attention from regulators. The Federal Trade Commission looked into the issue, and McDonald's approved an alternative machine for franchisees, ending Taylor's exclusive role on new equipment."
+    },
+    {
+      "heading": "Is the McDonalds ice cream machine fixed now?",
+      "text": "Things improved in late October 2024, when the U.S. Copyright Office granted an exemption that lets third-party technicians bypass digital locks to diagnose and repair commercial food equipment, including these machines. Franchisees can now hire outside repair services instead of waiting only for Taylor.\n\nThe exemption does not shorten the nightly cleaning cycle, so outages still happen. McBroken data reported by CNN showed nearly 15% of machines down on one day right after the ruling, compared with about 10% iFixit cited in 2023."
+    },
+    {
+      "heading": "How to check before you go",
+      "text": "In October 2020, software engineer Rashiq Zahid launched McBroken, a site that tracks whether each U.S. location's machine is working by trying to add an item to the cart in the McDonald's app. Its map shows a green or red dot for each restaurant.\n\nYou can also check the McDonald's app yourself: if McFlurries and cones will not add to your order, the machine is probably down."
+    },
+    {
+      "heading": "Tips for getting your McFlurry",
+      "text": "Why is the McDonalds ice cream machine always broken at one store but working at the next? Outages are store by store, so a few habits improve your odds:\n\n1. Avoid late nights, when many stores start the cleaning cycle.\n2. Check McBroken or the app before driving over.\n3. Try a second nearby location if yours is down.\n4. Order early in the afternoon on hot days, before demand peaks.\n\nFor dessert prices, see our [McDonald's menu prices](mcdonalds-menu) page."
     }
   ],
-
   "faqs": [
-    { "q": "Are McDonald's ice cream machines really broken that often?", "a": "Often they are not truly broken but mid-cleaning or locked after a failed cleaning cycle. The long automated cycle and tricky resets are the main reasons they show as unavailable." },
-    { "q": "Why can't staff just fix the machine?", "a": "The machines have confusing error codes, and for a long time many repairs and settings were restricted to specialized technicians, so staff often had to wait for service." },
-    { "q": "Is there a way to find a working machine?", "a": "The problem became so well known that people built unofficial trackers showing which McDonald's locations have working ice cream machines." }
+    {
+      "q": "Are McDonald's ice cream machines really broken that often?",
+      "a": "Usually they are mid-cleaning or locked after a failed cleaning cycle rather than truly broken."
+    },
+    {
+      "q": "Who makes the machines?",
+      "a": "Taylor, an Illinois-based equipment company that has supplied McDonald's since 1956."
+    },
+    {
+      "q": "Why couldn't staff fix it themselves?",
+      "a": "Repairs and diagnostics were locked to Taylor technicians until a 2024 copyright exemption allowed third-party repairs."
+    },
+    {
+      "q": "What is McBroken?",
+      "a": "A free tracker, launched in 2020, that shows which McDonald's locations have working ice cream machines."
+    }
   ],
-
   "internal_links": [
-    { "label": "McDonald's Menu With Prices", "slug": "mcdonalds-menu" },
-    { "label": "Who Owns McDonald's?", "slug": "who-owns-mcdonalds" },
-    { "label": "Wendy's Menu With Prices", "slug": "wendys-menu" }
+    {
+      "label": "McDonald's Menu With Prices",
+      "slug": "mcdonalds-menu"
+    },
+    {
+      "label": "Who Owns McDonald's?",
+      "slug": "who-owns-mcdonalds"
+    },
+    {
+      "label": "Wendy's Menu With Prices",
+      "slug": "wendys-menu"
+    }
   ],
-
   "_data_notes": {
-    "fact_source": "McDonald's soft-serve machines: long automated heat-clean cycle, lock on failed cycle, confusing error codes, historically restricted repairs (Taylor/Kytch saga, right-to-repair coverage), inspired working-machine trackers. Verified via web Nov 2026.",
-    "accuracy": "Explained factually and carefully; avoids naming specific companies in a disputed legal matter, frames as 'specialized technicians' and 'debates about repair rules'. Not pinned to a single date.",
-    "keyword_notes": "Volume ~6.6k, very high-interest meme query + strong PAA. Paired with the ownership guide and the McDonald's menu page."
-  }
+    "fact_source": "Taylor since 1956: USA Today via AOL. C602 in 13,000+ US restaurants: Wired via AOL/Cheapism. 151F daily heat: Wikipedia. ~4-hour cycle: widely reported (Wall Street Journal/Wired); Kytch 2019, lawsuit: Wikipedia + Cheapism. FTC inquiry 2021 and alternative machine approval: NPR Planet Money (2022) + Yahoo. Copyright Office exemption Oct 2024 for third-party repair of commercial food equipment: USA Today/AOL + SAN + CNN/WRAL. ~15% down after ruling: CNN/WRAL (McBroken). ~10% at any time: iFixit 2023. McBroken Oct 2020 Rashiq Zahid: Yahoo/Parade. Checked Dec 21 2026.",
+    "accuracy": "Legal dispute described neutrally.",
+    "keyword_notes": "~6.6k."
+  },
+  "intro": "Why is the McDonalds ice cream machine always broken? It is one of the internet's longest-running fast-food jokes, and the real answer involves a four-hour cleaning cycle, a single authorized repair company and a 2024 change in federal copyright rules."
 }
