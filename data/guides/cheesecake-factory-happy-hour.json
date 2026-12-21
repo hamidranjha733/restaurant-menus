@@ -5,71 +5,107 @@
   "brand": "The Cheesecake Factory",
   "brand_slug": "cheesecake-factory-menu",
   "cover_hint": "Reuse the Cheesecake Factory menu hero.",
-  "byline": "USA Food Menu Editorial",
-  "last_updated": "2026-11-14",
-
+  "last_updated": "2026-12-21",
   "seo": {
-    "meta_title": "Cheesecake Factory Happy Hour: Times, Menu & Prices",
-    "meta_description": "Cheesecake Factory happy hour runs Monday to Friday, 4 to 6 p.m., in the bar. What's on the menu, typical prices and the rules before you go.",
+    "meta_title": "Cheesecake Factory Happy Hour: Times, Menu, Prices, Drinks",
+    "meta_description": "Cheesecake Factory happy hour times, menu prices, drinks and bar rules, plus what is not discounted.",
     "h1": "When Is Cheesecake Factory Happy Hour?",
     "primary_keyword": "cheesecake factory happy hour",
     "keyword_volume": 7800,
-    "keyword_kd": 10
+    "keyword_kd": 10,
+    "related_keywords": [
+      "cheesecake factory happy hour times",
+      "cheesecake factory happy hour menu",
+      "cheesecake factory happy hour prices",
+      "cheesecake factory happy hour drinks",
+      "cheesecake factory happy hour weekends",
+      "cheesecake factory happy hour burger",
+      "does cheesecake factory have happy hour"
+    ]
   },
-
   "question": "When Is Cheesecake Factory Happy Hour?",
-
-  "quick_answer": "The Cheesecake Factory's happy hour runs Monday through Friday from 4 to 6 p.m. at most locations, and it is served in the bar area only, not the main dining room. The happy hour menu has discounted appetizers, small plates, a special Happy Hour Burger and, where state law allows, drink specials. There is no weekend happy hour.",
-
+  "quick_answer": "Yes, the chain has a happy hour: Monday to Friday, 4 to 6 p.m., in the bar area only. Appetizers are about $10.95 and small plates about $9.95 at a store checked in October 2026, and cocktails are about $2 off.",
   "key_facts": [
-    "Monday to Friday, 4 to 6 p.m. at most locations",
+    "Monday to Friday, 4 to 6 p.m., at most locations",
     "Bar area only, not the main dining room",
-    "Appetizers about $10.95 each at many locations (often $13 to $18 on the regular menu)",
-    "Includes a Happy Hour Burger you can't get at other times",
-    "No weekend happy hour; cheesecake is not discounted"
+    "Appetizers about $10.95, small plates about $9.95",
+    "About $2 off cocktails where state law allows",
+    "No weekend happy hour, and cheesecake is not discounted"
   ],
-
   "body": [
     {
       "heading": "Happy hour times",
-      "text": "Most Cheesecake Factory restaurants run happy hour Monday through Friday from 4 p.m. to 6 p.m. There is no happy hour on Saturday or Sunday. A few restaurants can set their own times, so it is worth checking your local location page before you go."
+      "text": "Most restaurants run happy hour Monday through Friday from 4 p.m. to 6 p.m., and The Takeout reports the same window at every location. There is no Saturday or Sunday happy hour, and none of the 214 U.S. store menus MenuXP checked listed a weekend session.\n\nA few states ban or limit happy hour drink pricing, so restaurants there may offer food deals only."
     },
     {
       "heading": "Bar seating only",
-      "text": "Happy hour prices are only for guests seated in the bar area. If you are seated in the main dining room, you will get the regular menu and prices."
+      "text": "Prices apply only to guests seated in the bar area. If you take a table in the main dining room, you get the regular menu, even during happy hour.\n\nBar seats are usually first come, first served, so arrive close to 4 p.m. on busy days."
     },
     {
-      "heading": "What's on the happy hour menu",
-      "text": "The menu changes a little by location, but it usually has around a dozen appetizers, a few smaller plates and the Happy Hour Burger, a double cheeseburger that is only sold during happy hour. Typical picks include fried calamari, Avocado Eggrolls, sliders and crispy Brussels sprouts. At many locations the appetizers are about $10.95 each, compared with roughly $13 to $18 on the regular menu, and small plates are a little less."
+      "heading": "Happy hour menu and prices",
+      "text": "Cheesecake Factory happy hour menu prices were read from the Wichita, Kansas, store's own menu in October 2026 by MenuXP:\n\n| Category | Happy hour price | Regular price |\n|---|---|---|\n| Appetizers (about a dozen choices) | about $10.95 | about $13 to $18 |\n| Small plates and snacks | about $9.95 | higher |\n| Happy Hour Burger | happy hour only | not sold |\n| Cocktails | about $2 off | full price |\n\nOther stores charge a little more or less. Typical appetizer picks include fried calamari, Avocado Eggrolls, sliders, crispy Brussels sprouts and Korean Fried Cauliflower."
     },
     {
-      "heading": "Drinks and what's not included",
-      "text": "Where state law allows, happy hour also includes lower prices on some cocktails, wine and beer, and in some places alcohol must be ordered with food. Cheesecake is not part of happy hour, so slices stay at their regular price. Happy hour prices are for dine-in at the bar, not takeout or delivery."
+      "heading": "The Happy Hour Burger",
+      "text": "The Happy Hour Burger is a double cheeseburger sold only during happy hour, a detail FSR Magazine and The Cheesecake Factory's own 2020 announcement both noted. It is one of the best values on the menu because there is no regular-price version.\n\nIn spring 2020, the chain even sold a to-go happy hour menu with the burger and ten items for $7.50 each, but that was a limited-time offer."
     },
     {
-      "heading": "How to see your local happy hour menu",
-      "text": "On The Cheesecake Factory's website, choose your location and open its details. If the restaurant has a happy hour menu, it is listed there. If it isn't, that location may not offer happy hour. For regular prices, including slices and entrees, see our Cheesecake Factory menu page."
+      "heading": "Best picks and calories",
+      "text": "Value-minded regulars order the items with the biggest gap between happy hour and regular prices. Good picks:\n\n- **Avocado Eggrolls:** one of the chain's signature starters.\n- **Fried calamari:** a large, shareable plate.\n- **Sliders:** mini burgers that work as a light dinner.\n- **Crispy Brussels sprouts:** a lighter-tasting option.\n\nPortions match the regular menu, so calories are the same as the full-price versions, and fried starters can be very high in calories. Sharing two or three plates between friends keeps both the bill and the calories down. Check the nutrition guide on the chain's website if you are counting."
+    },
+    {
+      "heading": "Happy hour drinks",
+      "text": "Where state law allows, the chain takes about $2 off its cocktail menu of 28 drinks, according to Tasting Table. Wine, beer and well drink specials vary by restaurant, and some locations require you to order food with alcohol.\n\nA PureWow taste test found most happy hour cocktails around $8.50. You must be 21 or older for any drink special."
+    },
+    {
+      "heading": "What is not included",
+      "text": "A few things stay at full price:\n\n- Cheesecake slices and other desserts\n- Entrees, pastas and salads from the regular menu\n- Takeout and delivery orders\n- Anything ordered at a dining room table\n\nCheesecake Rewards members can still get perks, such as a free slice offer, separately from happy hour."
+    },
+    {
+      "heading": "How to check your local happy hour",
+      "text": "Follow these steps before you go:\n\n1. Open The Cheesecake Factory website and choose your location.\n2. Look for a Happy Hour Menu link on the location page.\n3. If none is listed, call the restaurant, since it may not offer happy hour.\n\nFor slice and entree prices, see our [Cheesecake Factory menu prices](cheesecake-factory-menu) page."
     }
   ],
-
   "faqs": [
-    { "q": "What time is happy hour at the Cheesecake Factory?", "a": "Monday through Friday, 4 to 6 p.m., at most locations." },
-    { "q": "Is Cheesecake Factory happy hour on weekends?", "a": "No. Happy hour is a weekday deal only." },
-    { "q": "Can you get happy hour at a regular table?", "a": "No. Happy hour prices are for the bar area only." },
-    { "q": "How much are appetizers during happy hour?", "a": "About $10.95 each at many locations, versus roughly $13 to $18 on the regular menu. Prices vary by restaurant." },
-    { "q": "Is cheesecake discounted during happy hour?", "a": "No. Cheesecake stays at its regular price during happy hour." }
+    {
+      "q": "What time is happy hour at The Cheesecake Factory?",
+      "a": "From 4 to 6 p.m. on weekdays at most restaurants."
+    },
+    {
+      "q": "Is there happy hour on weekends?",
+      "a": "No. It is a weekday deal only."
+    },
+    {
+      "q": "Does happy hour apply at a regular table?",
+      "a": "No. Happy hour prices are for the bar area only."
+    },
+    {
+      "q": "Is cheesecake discounted during happy hour?",
+      "a": "No. Slices stay at their regular price."
+    }
   ],
-
   "internal_links": [
-    { "label": "Cheesecake Factory Menu With Prices", "slug": "cheesecake-factory-menu" },
-    { "label": "Applebee's Happy Hour Guide", "slug": "applebees-happy-hour" },
-    { "label": "Olive Garden Never-Ending Pasta Guide", "slug": "olive-garden-never-ending-pasta" },
-    { "label": "Calorie Calculator", "slug": "calorie-calculator" }
+    {
+      "label": "Cheesecake Factory Menu With Prices",
+      "slug": "cheesecake-factory-menu"
+    },
+    {
+      "label": "Applebee's Happy Hour Guide",
+      "slug": "applebees-happy-hour"
+    },
+    {
+      "label": "Olive Garden Never-Ending Pasta Guide",
+      "slug": "olive-garden-never-ending-pasta"
+    },
+    {
+      "label": "Calorie Calculator",
+      "slug": "calorie-calculator"
+    }
   ],
-
   "_data_notes": {
-    "fact_source": "Mon-Fri 4-6 p.m., bar only, no weekend, $10.95 appetizers vs $13.95-$17.95 regular, $9.95 small plates, cheesecake not included: MenuXP (from a Cheesecake Factory store menu read Oct 27, 2026; 214 US stores checked, none list weekend). 4-6 p.m. weekdays at all locations, about 14 starters, drinks list: The Takeout (March 2025). Bar only, not main dining; drink specials where allowed by law; how to find the location's happy hour menu; sample items (Happy Hour Burger, sliders, calamari, Avocado Eggrolls, Brussels sprouts): EatDrinkDeals (May 2026). Happy Hour Burger is a double cheeseburger only at happy hour: FSR Magazine. Some locations require alcohol with food: itsyummi. Checked Nov 14, 2026.",
+    "fact_source": "Mon-Fri 4-6 p.m., bar only, no weekend, $10.95 appetizers vs $13.95-$17.95 regular, $9.95 small plates, cheesecake not included: MenuXP (from a Cheesecake Factory store menu read Oct 27, 2026; 214 US stores checked, none list weekend). 4-6 p.m. weekdays at all locations, about 14 starters, drinks list: The Takeout (March 2025). Bar only, not main dining; drink specials where allowed by law; how to find the location's happy hour menu; sample items (Happy Hour Burger, sliders, calamari, Avocado Eggrolls, Brussels sprouts): EatDrinkDeals (May 2026). Happy Hour Burger is a double cheeseburger only at happy hour: FSR Magazine. Some locations require alcohol with food: itsyummi. Checked Nov 14, 2026. | Dec 21 2026 rewrite: $2 off 28 cocktails: Tasting Table/AOL. ~$8.50 cocktails: PureWow. Korean Fried Cauliflower, Wichita store read Oct 27 2026, 214 stores: MenuXP. All locations 4-6 & state bans: The Takeout. 2020 to-go $7.50 menu with Happy Hour Burger (double cheeseburger): Business Wire May 2020 + FSR. Rewards free slice: EatDrinkDeals.",
     "accuracy": "Prices hedged with 'about' and 'at many locations'.",
     "keyword_notes": "'cheesecake factory happy hour' 7.8k KD 10; also 'does cheesecake factory have happy hour' 600."
-  }
+  },
+  "intro": "Cheesecake Factory happy hour is one of the better chain deals for after-work snacks and drinks, but it comes with rules many guests miss. This guide covers the times, the food and drink prices, the Happy Hour Burger and where you have to sit to get it."
 }
