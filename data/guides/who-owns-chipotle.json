@@ -5,60 +5,95 @@
   "brand": "Chipotle",
   "brand_slug": "chipotle-menu",
   "cover_hint": "Reuse the Chipotle brand banner / menu hero.",
-  "byline": "USA Food Menu Editorial",
-  "last_updated": "2026-11",
-
+  "last_updated": "2026-12-22",
   "seo": {
-    "meta_title": "Who Owns Chipotle? (2026)",
-    "meta_description": "Chipotle is an independent, publicly traded company (NYSE: CMG). McDonald's once invested in it but fully sold out by 2006. Full story.",
-    "h1": "Who Owns Chipotle?",
+    "meta_title": "Who Owns Chipotle? Owner, Largest Shareholders and CEO",
+    "meta_description": "Who owns Chipotle? Largest shareholders, the CEO, the McDonald's years and why it does not franchise.",
+    "h1": "Chipotle Owners: Shareholders, CEO and the McDonald's Era",
     "primary_keyword": "who owns chipotle",
     "keyword_volume": 4400,
-    "keyword_kd": 2
+    "keyword_kd": 2,
+    "related_keywords": [
+      "who owns chipotle now",
+      "chipotle owner",
+      "chipotle largest shareholders",
+      "chipotle ceo",
+      "is chipotle owned by mcdonalds",
+      "chipotle founder",
+      "is chipotle a franchise"
+    ]
   },
-
   "question": "Who Owns Chipotle?",
-
-  "quick_answer": "Chipotle is an independent, publicly traded company listed on the New York Stock Exchange under the ticker CMG, so it is owned by its shareholders rather than a parent company. McDonald's was once a major investor and helped Chipotle grow, but it fully sold its stake by 2006. Chipotle was founded in 1993 by Steve Ells in Denver, Colorado.",
-
+  "quick_answer": "Chipotle Mexican Grill is owned by its public shareholders and trades on the New York Stock Exchange as CMG. Big funds such as Vanguard hold the most shares, and Scott Boatwright has been CEO since November 2024.",
   "key_facts": [
-    "Publicly traded on the NYSE under ticker CMG",
-    "Owned by its shareholders, no single parent company",
-    "Founded: 1993, Denver, Colorado, by Steve Ells",
-    "McDonald's was a past investor but exited fully by 2006",
-    "Known for build-your-own burritos and bowls"
+    "Public company, NYSE ticker CMG",
+    "Institutions own about 92% of shares; Vanguard is the largest holder",
+    "CEO Scott Boatwright, since November 2024",
+    "Founded in Denver in 1993 by Steve Ells",
+    "McDonald's invested in 1998 and fully exited in 2006"
   ],
-
   "body": [
     {
-      "heading": "Who owns Chipotle?",
-      "text": "Chipotle Mexican Grill is a public company, which means it is owned collectively by its shareholders. It trades on the New York Stock Exchange under the ticker CMG and is run by its own management and board, not controlled by a larger restaurant conglomerate."
+      "heading": "Who owns the shares: Chipotle largest shareholders",
+      "text": "Chipotle has no controlling owner, and its ownership breakdown is typical of a large public company. Institutional investors hold roughly 92% of the stock, with The Vanguard Group the largest at about 9%, followed by other big asset managers such as BlackRock. Hedge funds hold stakes too, and Citadel added more than 4.5 million shares in 2025.\n\nInsiders own very little: CEO Scott Boatwright holds about 0.02% of shares. Anyone can buy CMG stock through a brokerage."
     },
     {
-      "heading": "The McDonald's connection",
-      "text": "A common question is whether McDonald's owns Chipotle. McDonald's did invest heavily in Chipotle in its early years and at one point held a large stake, which helped fund Chipotle's expansion. However, McDonald's fully divested its shares by 2006, around the time Chipotle went public, so the two companies are not connected today."
+      "heading": "Is Chipotle owned by McDonalds?",
+      "text": "Not anymore. McDonald's made its first investment in 1998 and became Chipotle's largest investor, helping it grow from 16 restaurants to more than 500.\n\nChipotle went public in January 2006, and McDonald's sold its remaining stake later that year to focus on its own brand. The two have been fully separate companies since then."
     },
     {
-      "heading": "The brand's roots",
-      "text": "Chipotle was founded in 1993 by Steve Ells, who opened the first location in Denver, Colorado. It pioneered the fast-casual, build-your-own burrito and bowl model and grew into one of the largest Mexican-style chains in the US as an independent public company."
+      "heading": "Founder Steve Ells",
+      "text": "Culinary school graduate Steve Ells opened the first Chipotle near the University of Denver in 1993, using money from his father. He planned it as a way to fund a fine-dining restaurant, but the burrito shop took off.\n\nElls led the company as CEO, then co-CEO, until 2017 and later served as executive chairman before leaving the board in 2020."
+    },
+    {
+      "heading": "Who runs Chipotle now",
+      "text": "Scott Boatwright became interim CEO in August 2024, when Brian Niccol left to run Starbucks, and was named permanent CEO in November 2024. He spent 18 years at Arby's before joining Chipotle and had been its chief restaurant officer.\n\n| Role | Person |\n|---|---|\n| CEO and director | Scott Boatwright |\n| President, chief strategy and technology officer | Curtis Garner |\n| Chairman | Scott Maw |\n\nThe company is headquartered in Newport Beach, California, after moving from Denver in 2018."
+    },
+    {
+      "heading": "Is Chipotle a franchise?",
+      "text": "No, not in the U.S. Chipotle owns and operates its U.S. restaurants instead of selling franchises, which lets it control food safety, training and its \"food with integrity\" standards.\n\nAbroad it has started using development partners, such as Alshaya Group in the Middle East, while keeping company-owned stores at home."
+    },
+    {
+      "heading": "The 2024 stock split",
+      "text": "Who owns Chipotle changed for small investors in June 2024, when the company did a 50-for-1 stock split. Shares that had traded above $3,000 became affordable to many more people, and employees could buy them more easily.\n\nFor burrito and bowl prices, see our [Chipotle menu prices](chipotle-menu) page."
     }
   ],
-
   "faqs": [
-    { "q": "Does McDonald's own Chipotle?", "a": "No. McDonald's was a major early investor but sold its entire stake by 2006. Chipotle is now an independent, publicly traded company." },
-    { "q": "Is Chipotle publicly traded?", "a": "Yes. Chipotle trades on the New York Stock Exchange under the ticker symbol CMG, so it is owned by its shareholders." },
-    { "q": "Who founded Chipotle?", "a": "Chipotle was founded in 1993 by Steve Ells in Denver, Colorado." }
+    {
+      "q": "Who is the largest shareholder of Chipotle?",
+      "a": "The Vanguard Group, with about 9% of shares."
+    },
+    {
+      "q": "Does McDonald's own Chipotle?",
+      "a": "No. McDonald's sold its last shares in 2006."
+    },
+    {
+      "q": "Who is Chipotle's CEO?",
+      "a": "Scott Boatwright, a former Arby's executive who became interim CEO when Brian Niccol left in 2024."
+    },
+    {
+      "q": "Can you buy a Chipotle franchise?",
+      "a": "No. Chipotle does not franchise in the U.S."
+    }
   ],
-
   "internal_links": [
-    { "label": "Chipotle Menu With Prices", "slug": "chipotle-menu" },
-    { "label": "Is Chipotle Actually Mexican?", "slug": "is-chipotle-actually-mexican" },
-    { "label": "Qdoba Menu With Prices", "slug": "qdoba-menu" }
+    {
+      "label": "Chipotle Menu With Prices",
+      "slug": "chipotle-menu"
+    },
+    {
+      "label": "Is Chipotle Actually Mexican?",
+      "slug": "is-chipotle-actually-mexican"
+    },
+    {
+      "label": "Qdoba Menu With Prices",
+      "slug": "qdoba-menu"
+    }
   ],
-
   "_data_notes": {
-    "fact_source": "Chipotle independent, public (NYSE: CMG); founded 1993 Denver by Steve Ells; McDonald's was a major investor but fully divested by 2006 (Money Digest / OCBJ IPO coverage). Verified via web Nov 2026.",
-    "accuracy": "Verified; directly corrects the widespread 'McDonald's owns Chipotle' myth.",
-    "keyword_notes": "Volume ~4.4k, strong 'does McDonald's own Chipotle' PAA. Paired with the 'is Chipotle Mexican' guide and the Chipotle menu page."
-  }
+    "fact_source": "Boatwright interim Aug 2024, CEO Nov 2024, 18 yrs Arby's: ir.chipotle.com. Ownership 0.02%, Garner president, Maw chairman: Simply Wall St (2026). Institutions ~92%, Vanguard ~9.21%: Simply Wall St. Citadel +4.5M shares: TIKR 2025. McDonald's 1998 investment, 16 to 500+ restaurants, IPO Jan 2006, full exit 2006; Ells 1993 Denver, father's loan, fine-dining plan, CEO until 2017, left board 2020; HQ to Newport Beach 2018; Niccol to Starbucks Aug 2024; 50-for-1 split June 2024; no US franchising; Alshaya partnership: widely documented (Wikipedia, company filings).",
+    "accuracy": "Shareholder % approximate.",
+    "keyword_notes": "who owns chipotle."
+  },
+  "intro": "Who owns Chipotle confuses a lot of people, partly because McDonald's once owned much of it. Today the burrito chain is an independent public company, and nearly every U.S. restaurant is company-owned. Here is who holds the shares, who runs it and how it got here."
 }
