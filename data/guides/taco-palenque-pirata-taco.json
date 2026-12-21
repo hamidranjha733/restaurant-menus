@@ -5,71 +5,104 @@
   "brand": "Taco Palenque",
   "brand_slug": "taco-palenque-menu",
   "cover_hint": "Reuse the Taco Palenque menu hero.",
-  "byline": "USA Food Menu Editorial",
-  "last_updated": "2026-11-14",
-
+  "last_updated": "2026-12-21",
   "seo": {
-    "meta_title": "Taco Palenque: The Pirata Taco, History and Locations",
-    "meta_description": "Taco Palenque is a Laredo-born Mexican chain famous for the Pirata taco. What a Pirata is, who founded Taco Palenque and where its 40-plus locations are.",
+    "meta_title": "Taco Palenque Pirata Taco: Menu, Price, Locations and Hours",
+    "meta_description": "Taco Palenque Pirata taco, price and menu favorites, plus locations, breakfast and the founder's story.",
     "h1": "Taco Palenque and the Pirata Taco, Explained",
     "primary_keyword": "taco palenque",
     "keyword_volume": 15000,
-    "keyword_kd": 0
+    "keyword_kd": 0,
+    "related_keywords": [
+      "taco palenque pirata",
+      "taco palenque menu",
+      "taco palenque prices",
+      "taco palenque locations",
+      "taco palenque near me",
+      "taco palenque breakfast",
+      "taco palenque hours",
+      "taco palenque founder"
+    ]
   },
-
   "question": "What Is Taco Palenque Known For?",
-
-  "quick_answer": "Taco Palenque is a Mexican fast-casual chain founded in Laredo, Texas, on July 1, 1987, by Juan Francisco 'Pancho' Ochoa, the same restaurateur who started El Pollo Loco. It's best known for the Pirata taco, a big flour tortilla filled with grilled fajita meat and refried beans, plus mesquite-grilled fajitas and a salsa bar with more than seven homemade salsas. It has about 42 locations: 39 in Texas and three in Monterrey, Mexico.",
-
+  "quick_answer": "The Pirata is the chain's signature taco: two warm, house-made flour tortillas stuffed with grilled beef fajita, creamy refried beans and melted cheddar cheese. It is big enough that many fans split it into two tacos, and it costs about $8 on the chain's online ordering in late 2026.",
   "key_facts": [
-    "Founded in Laredo, Texas, July 1, 1987",
-    "Founder Pancho Ochoa also started El Pollo Loco",
-    "Signature item: the Pirata taco",
-    "Salsa bar with 7+ homemade salsas",
-    "About 42 locations (39 in Texas, 3 in Mexico)"
+    "Pirata: two flour tortillas, beef fajita, refried beans and cheddar",
+    "Pirata Jr. (Piratita) is the smaller version",
+    "About $8 online for one Pirata; combos add fideo soup and a drink",
+    "Founded in Laredo, Texas, on July 1, 1987",
+    "About 40 locations, mostly in South and Central Texas"
   ],
-
   "body": [
     {
-      "heading": "What is a Pirata taco?",
-      "text": "The Pirata is Taco Palenque's signature taco and the item most fans order first. It's a large, handmade flour tortilla filled with grilled fajita meat and creamy refried beans, making it closer to a hearty folded meal than a small street taco. On our Taco Palenque menu page it's listed at about $4.89."
+      "heading": "What is in a Pirata taco?",
+      "text": "The chain calls the Pirata its tradition, and it bills itself as the \"Home of the Pirata.\" It starts with two soft flour tortillas made in the restaurant, layered and stuffed with seasoned beef fajita, refried beans and cheddar cheese.\n\nBecause there are two tortillas, many people pull it apart and make two tacos, as one DoorDash reviewer put it. Top it with avocado salsa or red salsa from the salsa bar, which is how the chain's Goldbelly kit serves it."
+    },
+    {
+      "heading": "Pirata sizes and versions",
+      "text": "There is more than one way to order it:\n\n| Item | What it is |\n|---|---|\n| Pirata Taco | Full size, two flour tortillas with fajita, beans and cheddar |\n| Pirata Jr. (Piratita) | A smaller version with the same fillings |\n| Breakfast Pirata | Potato and egg or potato and chorizo, with refried beans and cheddar |\n| Pirata Jr. Combo | Two Piratitas with fideo soup and a drink |\n| Combo 1 Pirata | One Pirata with fideo soup and a drink |\n\nThe breakfast version is served during morning hours, and a Weslaco location listed it at $3.49 for pickup. If you are comparing Texas taco chains, see [Torchy's Tacos prices](torchys-tacos-menu) too."
+    },
+    {
+      "heading": "Pirata prices",
+      "text": "Taco Palenque prices vary by store and by how you order. On the chain's own online ordering in late 2026, a single Pirata ran about $7.98 to $8.23 at stores in Laredo, McAllen and Houston, and the Pirata Jr. Combo about $18.44 to $19.05.\n\nPickup prices can be lower: a Weslaco store listed the one-Pirata combo at $11.89 and the Pirata Jr. combo at $15.49."
     },
     {
       "heading": "Other menu favorites",
-      "text": "Besides the Pirata, Taco Palenque is known for flame-grilled beef and chicken fajita plates, parrilladas (mixed grill platters), Panchos (tortilla chips loaded with beans, cheese and toppings), breakfast tacos and homemade desserts. Every location has a salsa bar with more than seven homemade salsas."
+      "text": "The Pirata is the headliner, but regulars order plenty more:\n\n- **Fajita plates and parrilladas:** mesquite-grilled beef and chicken fajitas, with parrilladas sized for two to four people.\n- **Panchos:** tortilla chips loaded with beans, cheese and toppings, plus a smaller Panchitos size.\n- **Casero tacos:** flour tortillas with sirloin, refried beans and Mexican red rice.\n- **Fideo soup:** the classic side in most combos.\n- **Fluffy collaboration burrito:** beef fajita, queso fresco, guacamole and sour cream, created with comedian Gabriel Iglesias.\n\nDrinks include horchata and jamaica alongside fountain sodas, and every location has a salsa bar with more than seven house-made salsas."
     },
     {
-      "heading": "Who founded Taco Palenque",
-      "text": "Juan Francisco 'Pancho' Ochoa, originally from Sinaloa, Mexico, created the El Pollo Loco grilled-chicken concept before opening Taco Palenque in Laredo on July 1, 1987. His idea was a drive-thru Mexican fast-food chain serving authentic food. In 2005 the Ochoa family also opened Palenque Grill, a sit-down, full-service sister restaurant with margaritas and parrilladas."
+      "heading": "Who founded the chain",
+      "text": "Juan Francisco \"Pancho\" Ochoa, originally from Sinaloa, Mexico, opened the first restaurant in Laredo on July 1, 1987. Before that he created [El Pollo Loco](el-pollo-loco-menu), the grilled chicken chain, though the two companies are separate today.\n\nOchoa wanted a drive-thru chain that served authentic Mexican food. In 2005 the family added Palenque Grill, a sit-down restaurant with margaritas and parrilladas."
     },
     {
-      "heading": "Where Taco Palenque is",
-      "text": "Taco Palenque started in Laredo and spread across South Texas, reaching McAllen in 1998, Brownsville in 2001, San Antonio in 2007 and Houston in 2010, and later central Texas cities like Round Rock. Today it has about 42 locations, 39 in Texas and three in Monterrey, Nuevo León. Use the store finder on Taco Palenque's website for hours, since many locations serve breakfast."
+      "heading": "Locations and hours",
+      "text": "Locations are concentrated in Texas. The chain grew from Laredo to McAllen in 1998, Brownsville in 2001, San Antonio in 2007 and Houston in 2010, and later reached Central Texas cities such as Round Rock.\n\nCounts differ by source, from 32 in 2022 to about 42 in 2026, including a few in Monterrey, Mexico. Hours vary too: some stores open at 7 a.m. for breakfast and several stay open until close to midnight, so check the store finder or a near me search in Google Maps before you go."
     },
     {
-      "heading": "Prices",
-      "text": "Taco Palenque is affordable: breakfast tacos start around $1.99, fajita tacos run about $2.79 to $4.19, and fajita plates about $11 to $13. See our Taco Palenque menu page for full prices."
+      "heading": "How to order like a regular",
+      "text": "A few habits help on a first visit:\n\n1. Order a Pirata and split it into two tacos if you are not very hungry.\n2. Pick up avocado and red salsas from the salsa bar.\n3. Get a combo if you want fideo soup and a drink.\n4. Come in the morning for a Breakfast Pirata."
     }
   ],
-
   "faqs": [
-    { "q": "What is a Pirata at Taco Palenque?", "a": "A large handmade flour tortilla filled with grilled fajita meat and refried beans." },
-    { "q": "Who founded Taco Palenque?", "a": "Juan Francisco 'Pancho' Ochoa, who also founded El Pollo Loco." },
-    { "q": "Where is Taco Palenque from?", "a": "Laredo, Texas, where it opened on July 1, 1987." },
-    { "q": "How many Taco Palenque locations are there?", "a": "About 42: 39 in Texas and three in Monterrey, Mexico." },
-    { "q": "Is Taco Palenque related to El Pollo Loco?", "a": "They share a founder, Pancho Ochoa, but are separate companies today." }
+    {
+      "q": "What is a Pirata?",
+      "a": "Two house-made flour tortillas filled with beef fajita, refried beans and melted cheddar cheese."
+    },
+    {
+      "q": "How much is a Pirata taco?",
+      "a": "About $8 on online ordering in late 2026, with combos from about $11.89 at some stores."
+    },
+    {
+      "q": "Who owns the chain?",
+      "a": "Founder Juan Francisco \"Pancho\" Ochoa and his family, who also run Palenque Grill."
+    },
+    {
+      "q": "Is it related to El Pollo Loco?",
+      "a": "They share a founder, but they are separate companies today."
+    }
   ],
-
   "internal_links": [
-    { "label": "Taco Palenque Menu With Prices", "slug": "taco-palenque-menu" },
-    { "label": "Is El Pollo Loco Healthy?", "slug": "is-el-pollo-loco-healthy" },
-    { "label": "Torchy's Tacos Secret Menu", "slug": "torchys-secret-menu" },
-    { "label": "Qdoba vs. Chipotle", "slug": "qdoba-vs-chipotle" }
+    {
+      "label": "Taco Palenque Menu With Prices",
+      "slug": "taco-palenque-menu"
+    },
+    {
+      "label": "Is El Pollo Loco Healthy?",
+      "slug": "is-el-pollo-loco-healthy"
+    },
+    {
+      "label": "Torchy's Tacos Secret Menu",
+      "slug": "torchys-secret-menu"
+    },
+    {
+      "label": "Qdoba vs. Chipotle",
+      "slug": "qdoba-vs-chipotle"
+    }
   ],
-
   "_data_notes": {
-    "fact_source": "Founded 1987 in Laredo by Juan Francisco 'Pancho' Ochoa from Sinaloa; 42 locations (39 TX, 3 Mexico); fajita plate, parrillada, pirata taco, panchos, desserts; salsa bar 7+ salsas; drive-thru authentic Mexican idea; Palenque Grill 2005: Wikipedia. July 1, 1987 opening; Pirata with handmade tortillas, refried beans, grilled carne asada: Texas Happens. Ochoa created El Pollo Loco recipe/concept: Wikipedia mirror, Goldbelly, Visit Laredo. 42 locations, 39 TX + 3 Nuevo León: Texas Border Business. Expansion McAllen 1998, Brownsville 2001, San Antonio 2007, Houston 2010: Palenque Group profile. Round Rock location: Go Round Rock. Breakfast tacos (Mariachis): Wikipedia mirror. Monterrey: Wikipedia (2026). Prices: site's Taco Palenque menu page. Checked Nov 14, 2026.",
+    "fact_source": "Founded 1987 in Laredo by Juan Francisco 'Pancho' Ochoa from Sinaloa; 42 locations (39 TX, 3 Mexico); fajita plate, parrillada, pirata taco, panchos, desserts; salsa bar 7+ salsas; drive-thru authentic Mexican idea; Palenque Grill 2005: Wikipedia. July 1, 1987 opening; Pirata with handmade tortillas, refried beans, grilled carne asada: Texas Happens. Ochoa created El Pollo Loco recipe/concept: Wikipedia mirror, Goldbelly, Visit Laredo. 42 locations, 39 TX + 3 Nuevo León: Texas Border Business. Expansion McAllen 1998, Brownsville 2001, San Antonio 2007, Houston 2010: Palenque Group profile. Round Rock location: Go Round Rock. Breakfast tacos (Mariachis): Wikipedia mirror. Monterrey: Wikipedia (2026). Prices: site's Taco Palenque menu page. Checked Nov 14, 2026. | Dec 21 2026 rewrite: Pirata = two flour tortillas, fajitas, refried beans, cheddar: tacopalenque.com menu + order.online/DoorDash listings. 'Home of the Pirata': order.online McPherson store. Online prices $7.98-$8.23, Pirata Jr combo $18.44-$19.05: order.online Laredo/McAllen/Houston stores (Dec 2026). Weslaco pickup combos $11.89/$15.49, Breakfast Pirata $3.49: Toast. Goldbelly kit with avocado and red salsa: Goldbelly. Fluffy burrito: DoorDash. 32 locations (2022): Wikipedia. NOTE: brand menu page lists Pirata $4.89 (Oct 2026) - re-check.",
     "accuracy": "Pirata fillings from Texas Happens (cheese omitted as unconfirmed). El Pollo Loco U.S. brand was sold, so the companies are separate.",
     "keyword_notes": "'taco palenque' 15k KD 0 (brand/info intent); question keywords are tiny."
-  }
+  },
+  "intro": "Taco Palenque is a South Texas Mexican fast-casual chain with drive-thrus, a salsa bar and a cult following for one item above all: the Pirata taco. Here is what the Pirata is, what it costs, what else to order and where to find a location."
 }
