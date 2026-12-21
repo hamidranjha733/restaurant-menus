@@ -5,71 +5,102 @@
   "brand": "Little Caesars",
   "brand_slug": "little-caesars-menu",
   "cover_hint": "Reuse the Little Caesars menu hero.",
-  "byline": "USA Food Menu Editorial",
-  "last_updated": "2026-11-14",
-
+  "last_updated": "2026-12-22",
   "seo": {
-    "meta_title": "Little Caesars Crazy Bread: Price, Calories & Crazy Sauce",
-    "meta_description": "Crazy Bread is Little Caesars' eight buttery garlic breadsticks topped with Parmesan, about $3.99. Price, calories, Crazy Sauce and Stuffed Crazy Bread.",
-    "h1": "What Is Little Caesars Crazy Bread?",
+    "meta_title": "Little Caesars Crazy Bread: Price, Calories and Recipe",
+    "meta_description": "Little Caesars Crazy Bread price, calories, Crazy Sauce, Stuffed Crazy Bread and an easy copycat recipe.",
+    "h1": "Crazy Bread at Little Caesars: What It Is and What It Costs",
     "primary_keyword": "little caesars crazy bread",
     "keyword_volume": 4300,
-    "keyword_kd": 0
+    "keyword_kd": 0,
+    "related_keywords": [
+      "little caesars crazy bread price",
+      "little caesars crazy bread calories",
+      "little caesars crazy bread recipe",
+      "little caesars crazy sauce",
+      "stuffed crazy bread",
+      "little caesars crazy combo"
+    ]
   },
-
   "question": "What Is Little Caesars Crazy Bread?",
-
-  "quick_answer": "Crazy Bread is Little Caesars' signature side: eight soft breadsticks brushed with buttery garlic flavor and sprinkled with Parmesan cheese. An order usually costs about $3.99, or a little more as a Crazy Combo with a cup of Crazy Sauce, Little Caesars' marinara dip. Each breadstick is about 100 calories, so a full order is around 800.",
-
+  "quick_answer": "It is eight soft breadsticks made from pizza dough, brushed with buttery garlic flavor and sprinkled with Parmesan cheese. An order costs about $3.25 to $3.99 in store and has about 800 calories.",
   "key_facts": [
-    "8 breadsticks with buttery garlic flavor and Parmesan",
-    "About $3.99 at many stores; prices vary",
-    "Crazy Sauce is a marinara dipping sauce",
-    "About 100 calories per breadstick, 800 per order",
-    "Contains wheat, milk and soy"
+    "8 breadsticks per order",
+    "About $3.25 to $3.99 in store; more on delivery apps",
+    "About 800 calories and 25 g protein per order",
+    "Crazy Combo pairs it with marinara-style Crazy Sauce",
+    "Stuffed Crazy Bread has cheese inside"
   ],
-
   "body": [
     {
-      "heading": "What Crazy Bread is",
-      "text": "Crazy Bread is a bag of eight breadsticks made from Little Caesars' pizza dough. After baking, they are brushed with a buttery garlic topping and sprinkled with Parmesan cheese. They are soft rather than crunchy, and they are usually ready to grab like the Hot-N-Ready pizzas. Crazy Bread is one of the chain's best-known items and is often added to pizza orders."
+      "heading": "What is in Crazy Bread",
+      "text": "Each order is eight breadsticks cut from Little Caesars' pizza dough and baked, then brushed with a butter-flavored garlic topping and dusted with grated Parmesan. They are soft and chewy rather than crunchy.\n\nMost stores keep bags ready to grab, just like Hot-N-Ready pizzas, so it is one of the fastest add-ons on the menu."
     },
     {
-      "heading": "How much Crazy Bread costs",
-      "text": "At many Little Caesars stores, an eight-piece order of Crazy Bread costs about $3.99, and the Crazy Combo, which adds a cup of Crazy Sauce, costs a little more. Prices vary by location. Crazy Bread is also part of combo deals, such as the Hot-N-Ready Classic Combo with a pizza and a 2-liter drink. The Little Caesars app shows your store's exact prices and any coupons."
+      "heading": "Price",
+      "text": "Prices are set by each franchise:\n\n| Item | Typical in-store price | Typical delivery-app price |\n|---|---|---|\n| Crazy Bread (8 sticks) | about $3.25 to $3.99 | about $5.70 to $6.50 |\n| Crazy Combo (with Crazy Sauce) | about $3.99 | about $4.80 to $6.60 |\n| Crazy Sauce cup | about $1.00 | varies |\n| Stuffed Crazy Bread | about $3.49 | about $4.20 or more |\n\nDelivery apps such as DoorDash sometimes run buy-one-get-one deals on the Crazy Combo, so check the app before ordering."
     },
     {
-      "heading": "What Crazy Sauce is",
-      "text": "Crazy Sauce is Little Caesars' marinara dipping sauce, made for Crazy Bread. It is a tomato sauce seasoned with herbs and served cold in a cup. You can order it on its own or get it with Crazy Bread in a Crazy Combo."
+      "heading": "Calories and nutrition",
+      "text": "Little Caesars' U.S. nutrition guide lists a full order of Crazy Bread at 800 calories with 25 grams of protein, or about 100 calories per breadstick. A cup of Crazy Sauce adds 30 calories.\n\nThe cheesier sides are heavier: Italian Cheese Bread (10 sticks) is about 1,340 calories, and Stuffed Crazy Bread with sauce is about 980."
     },
     {
-      "heading": "Crazy Bread calories and allergens",
-      "text": "Each breadstick has about 100 calories, so a full order of eight comes to around 800 calories, before any dipping sauce. Crazy Bread contains wheat, milk and soy, so it isn't suitable for those allergies. Check Little Caesars' nutrition guide for the latest numbers."
+      "heading": "Crazy Sauce and the Crazy Combo",
+      "text": "Crazy Sauce is Little Caesars' marinara-style dipping sauce, slightly sweet and tomato-forward. The Crazy Combo pairs a full bag of Crazy Bread with one cup of Crazy Sauce for a small upcharge.\n\nYou can also dip the breadsticks in Caesar Dips such as Ranch, Buttery Garlic or Cheezy Jalapeño, sold for well under a dollar each."
     },
     {
-      "heading": "Stuffed Crazy Bread",
-      "text": "Little Caesars also sells Stuffed Crazy Bread, which is three larger breadsticks stuffed with cheese and served with Crazy Sauce. It is much richer: an order is around 980 calories. It has come and gone as a limited-time item, so availability varies by store."
+      "heading": "Stuffed Crazy Bread and other bread sides",
+      "text": "Little Caesars has expanded the idea into a family of breads:\n\n- **Stuffed Crazy Bread:** breadsticks filled with melted cheese, served with Crazy Sauce.\n- **Italian Cheese Bread:** 10 cheesy flat breadsticks.\n- **Pepperoni Cheese Bread:** cheese bread topped with pepperoni.\n- **Detroit-Style Slices-N-Stix:** two deep-dish slices, four cheese bread pieces and Crazy Sauce for $4.99, brought back in September 2026."
+    },
+    {
+      "heading": "Copycat Crazy Bread recipe",
+      "text": "Little Caesars Crazy Bread is easy to copy at home. For eight sticks:\n\n1. Roll 1 pound of pizza dough into a rectangle about 1/2 inch thick.\n2. Cut it into 8 strips and bake on a greased pan at 425°F for about 12 minutes, until golden.\n3. Brush the hot sticks with 3 tablespoons of melted butter mixed with 1/2 teaspoon of garlic salt.\n4. Sprinkle with 2 tablespoons of finely grated Parmesan.\n\nServe with warm marinara for a homemade Crazy Combo."
+    },
+    {
+      "heading": "More from Little Caesars",
+      "text": "Crazy Bread has been on the menu since the early 1980s and remains one of the chain's best-known items. For pizza and combo prices, see our [Little Caesars menu prices](little-caesars-menu) page."
     }
   ],
-
   "faqs": [
-    { "q": "How much is Crazy Bread at Little Caesars?", "a": "About $3.99 for eight breadsticks at many stores. Prices vary by location." },
-    { "q": "How many pieces of Crazy Bread come in an order?", "a": "Eight breadsticks." },
-    { "q": "What is Crazy Sauce?", "a": "Little Caesars' marinara dipping sauce, served cold with Crazy Bread." },
-    { "q": "How many calories are in Little Caesars Crazy Bread?", "a": "About 100 per breadstick, or around 800 for a full order of eight." },
-    { "q": "Does Crazy Bread have cheese?", "a": "It is topped with Parmesan, but it isn't stuffed. Stuffed Crazy Bread is the cheese-filled version." }
+    {
+      "q": "How many breadsticks come in an order?",
+      "a": "Eight breadsticks."
+    },
+    {
+      "q": "How much is Crazy Bread?",
+      "a": "About $3.25 to $3.99 in store, depending on the location."
+    },
+    {
+      "q": "How many calories are in Crazy Bread?",
+      "a": "About 800 calories for a full order, or roughly 100 per stick."
+    },
+    {
+      "q": "What is Crazy Sauce?",
+      "a": "Little Caesars' marinara dipping sauce, about 30 calories per cup."
+    }
   ],
-
   "internal_links": [
-    { "label": "Little Caesars Menu With Prices", "slug": "little-caesars-menu" },
-    { "label": "Is the Little Caesars Hot-N-Ready Still $5?", "slug": "little-caesars-hot-n-ready-price" },
-    { "label": "What Is Papa John's Garlic Sauce?", "slug": "papa-johns-garlic-sauce" },
-    { "label": "Calorie Calculator", "slug": "calorie-calculator" }
+    {
+      "label": "Little Caesars Menu With Prices",
+      "slug": "little-caesars-menu"
+    },
+    {
+      "label": "Is the Little Caesars Hot-N-Ready Still $5?",
+      "slug": "little-caesars-hot-n-ready-price"
+    },
+    {
+      "label": "What Is Papa John's Garlic Sauce?",
+      "slug": "papa-johns-garlic-sauce"
+    },
+    {
+      "label": "Calorie Calculator",
+      "slug": "calorie-calculator"
+    }
   ],
-
   "_data_notes": {
-    "fact_source": "'Eight buttery garlic flavored bread sticks, sprinkled with parmesan cheese' and Stuffed Crazy Bread = three pieces stuffed with cheese plus Crazy Sauce: Little Caesars menu text on DoorDash. $3.99 for 8 / 800 calories: SixStoreys (Aug 2026), Menupedia (2026), site's own Little Caesars menu page. Crazy Combo ~$3.99 vs Crazy Bread $3.25 at one store: Mobile Cuisine (shows prices vary). 100 cal per stick, allergens gluten/milk/soy/wheat, same dough as pizza: nutrition aggregator (dmcoffee) and Nutrola. Crazy Sauce marinara served cold, herbs: ShopFood. Stuffed Crazy Bread 980 calories: FatSecret / The Impulsive Buy; limited-time at launch: Fast Food Post. Checked Nov 14, 2026.",
-    "accuracy": "Allergen line from third-party data; points readers to Little Caesars nutrition guide. Crazy Sauce calorie figures conflict across sources (30-90), so none given.",
-    "keyword_notes": "'little caesars crazy bread' 4.3k KD 0."
-  }
+    "fact_source": "800 cal/25g protein, Italian Cheese Bread 1,340: Nutriscan citing LC US nutrition guide (Oct 2026). Crazy Sauce 30 cal, Stuffed Crazy Bread 980: FatSecret. In-store $3.25 Crazy Bread, $3.99 Combo, $1 sauce, $3.49 Stuffed: Mobile Cuisine; $3.99: Sixstoreys 2026. Delivery prices $4.82-$6.64, BOGO: DoorDash listings. Slices-N-Stix $4.99 return Sept 2026: NRN. Caesar Dips: Mobile Cuisine ($0.59). Early 1980s debut (1982): widely reported. Copycat method: standard.",
+    "accuracy": "Prices vary by franchise; ranges given.",
+    "keyword_notes": "little caesars crazy bread."
+  },
+  "intro": "Little Caesars Crazy Bread is the bag of buttery garlic breadsticks that rides along with millions of Hot-N-Ready pizzas. This guide covers what is in it, the price, calories, the dipping sauce, the stuffed version and how to make it at home."
 }
