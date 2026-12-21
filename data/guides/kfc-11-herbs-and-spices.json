@@ -5,60 +5,94 @@
   "brand": "KFC",
   "brand_slug": "kfc-menu",
   "cover_hint": "Reuse the KFC brand banner / menu hero. Red/white accent.",
-  "byline": "USA Food Menu Editorial",
-  "last_updated": "2026-11",
-
+  "last_updated": "2026-12-22",
   "seo": {
-    "meta_title": "What Are KFC's 11 Herbs and Spices?",
-    "meta_description": "KFC's 11 herbs and spices recipe is a closely guarded secret created by Colonel Sanders. Here's what's known and why it stays hidden.",
+    "meta_title": "KFC 11 Herbs and Spices: The Leaked List and Recipe",
+    "meta_description": "KFC 11 herbs and spices: the 2016 leaked list, what KFC says, how it is protected and a copycat recipe.",
     "h1": "What Are KFC's 11 Herbs and Spices?",
     "primary_keyword": "kfc 11 herbs and spices",
     "keyword_volume": 4400,
-    "keyword_kd": 1
+    "keyword_kd": 1,
+    "related_keywords": [
+      "kfc 11 herbs and spices list",
+      "kfc 11 herbs and spices recipe",
+      "kfc 11 herbs and spices leaked",
+      "kfc secret recipe",
+      "kfc original recipe",
+      "colonel sanders 11 herbs and spices"
+    ]
   },
-
   "question": "What Are KFC's 11 Herbs and Spices?",
-
-  "quick_answer": "KFC's '11 herbs and spices' is the secret seasoning blend Colonel Harland Sanders created for his fried chicken, and the exact recipe is one of the most closely guarded secrets in the food industry. KFC keeps the full formula confidential, so while people often guess common seasonings like pepper, paprika, garlic and herbs, the real, precise blend has never been officially confirmed.",
-
+  "quick_answer": "KFC has never confirmed the recipe. The best-known candidate is a list Sanders's nephew showed the Chicago Tribune in 2016: salt, thyme, basil, oregano, celery salt, black pepper, dried mustard, paprika, garlic salt, ground ginger and white pepper, mixed with 2 cups of flour.",
   "key_facts": [
-    "The blend was created by Colonel Harland Sanders",
-    "The exact recipe is a closely guarded trade secret",
-    "KFC has never officially confirmed the full list",
-    "Commonly guessed ingredients include pepper, paprika, garlic and salt",
-    "Security measures protect the original recipe"
+    "Created by Colonel Harland Sanders, perfected around 1939",
+    "KFC keeps the official recipe locked in a vault in Louisville",
+    "Two separate suppliers each make part of the blend",
+    "A 2016 leaked list came close in the Chicago Tribune's test kitchen",
+    "KFC says the leaked list is not accurate"
   ],
-
   "body": [
     {
-      "heading": "A famous secret recipe",
-      "text": "The '11 herbs and spices' is the seasoning mix Colonel Sanders developed for KFC's Original Recipe fried chicken. It is one of the best-known secret recipes in the world, and KFC treats it as a core trade secret rather than public information."
+      "heading": "The 2016 leaked list",
+      "text": "In August 2016, Chicago Tribune reporter Jay Jones visited Joe Ledington, Sanders's nephew, in Corbin, Kentucky. In a family scrapbook, on the back of the will of Claudia Sanders, the Colonel's wife, was a handwritten list titled \"11 spices, mix with 2 cups white flour.\"\n\n| Ingredient | Amount |\n|---|---|\n| Salt | 2/3 tablespoon |\n| Thyme | 1/2 tablespoon |\n| Basil | 1/2 tablespoon |\n| Oregano | 1/3 tablespoon |\n| Celery salt | 1 tablespoon |\n| Black pepper | 1 tablespoon |\n| Dried mustard | 1 tablespoon |\n| Paprika | 4 tablespoons |\n| Garlic salt | 2 tablespoons |\n| Ground ginger | 1 tablespoon |\n| White pepper | 3 tablespoons |\n\nLedington first said this was the original blend, then backed off and said he did not know for sure."
     },
     {
-      "heading": "Why it stays hidden",
-      "text": "KFC protects the recipe carefully. The company has described keeping the original handwritten formula secured, and it is said that no single supplier knows the whole blend, with different parts mixed separately. This secrecy is part of the brand's marketing as well as its recipe protection."
+      "heading": "Did the leaked recipe match?",
+      "text": "The Tribune's test kitchen fried chicken with the list and found it close but not identical. When cooks added a little Accent, a seasoning made of MSG, the result was nearly indistinguishable from KFC's Original Recipe.\n\nKFC confirmed that it uses MSG but said the leaked list was not accurate. Ledington said white pepper was the real secret, because few cooks used it in the 1950s, and that as a boy he mixed the blend in a tub on his uncle's garage roof."
     },
     {
-      "heading": "What people think is in it",
-      "text": "Over the years there have been many guesses and leaked lists claiming to reveal the blend, often including everyday seasonings like black and white pepper, paprika, garlic, salt and various herbs. KFC has not officially confirmed any of these, so the precise, authentic 11-ingredient mix remains unverified."
+      "heading": "KFC's response",
+      "text": "KFC's position has always been that the recipe is a trade secret. The company says Sanders perfected it in 1939, and its official handwritten copy is kept in a vault at the Louisville, Kentucky, headquarters.\n\nTo protect it, KFC uses two separate suppliers, each making part of the blend, so neither knows the whole formula. Only a small number of employees are said to know the full recipe."
+    },
+    {
+      "heading": "How the Colonel cooked his chicken",
+      "text": "Colonel Sanders sold his chicken at a roadside service station in Corbin in the 1930s. Pan-frying took about 30 minutes per order, and deep-frying dried out the chicken, so he adopted the pressure fryer, which cooks crisp, juicy chicken much faster.\n\nKFC still pressure-fries Original Recipe chicken today, which is part of why home copies taste different even with the right seasoning."
+    },
+    {
+      "heading": "Copycat herbs and spices recipe",
+      "text": "KFC 11 herbs and spices recipe copycats usually follow the Tribune list. A simple version:\n\n1. Mix the 11 seasonings above with 2 cups of all-purpose flour, plus a pinch of MSG if you like.\n2. Soak chicken pieces in buttermilk and egg for at least an hour.\n3. Dredge each piece firmly in the seasoned flour.\n4. Fry at about 325°F to 350°F until the inside reaches 165°F, ideally in a pressure fryer or covered pot.\n\nBecause the list makes a lot of seasoning, many cooks halve it."
+    },
+    {
+      "heading": "Other theories",
+      "text": "Sanders once asked Bill Summers of Marion-Kay Spices in Indiana to recreate his blend, and Marion-Kay still sells a seasoning called 99-X that Sanders biographer Josh Ozersky said tastes the same as the original.\n\nWendy's founder Dave Thomas, a former KFC franchisee, argued the real genius was the idea of a secret recipe itself. For prices on buckets and meals, see our [KFC menu prices](kfc-menu) page."
     }
   ],
-
   "faqs": [
-    { "q": "Does KFC reveal its 11 herbs and spices?", "a": "No. KFC keeps the exact recipe a closely guarded secret and has never officially confirmed the full list of ingredients." },
-    { "q": "Who created KFC's secret recipe?", "a": "Colonel Harland Sanders created the 11 herbs and spices blend for KFC's Original Recipe fried chicken." },
-    { "q": "What ingredients are rumored to be in it?", "a": "Common guesses include black and white pepper, paprika, garlic, salt and various herbs, but none of these are officially confirmed by KFC." }
+    {
+      "q": "What are the 11 herbs and spices?",
+      "a": "KFC has never confirmed them. The leaked 2016 list includes salt, thyme, basil, oregano, celery salt, black pepper, mustard, paprika, garlic salt, ginger and white pepper."
+    },
+    {
+      "q": "Is the leaked recipe real?",
+      "a": "KFC says no, but the Chicago Tribune's test kitchen found it very close, especially with added MSG."
+    },
+    {
+      "q": "Where is the original recipe kept?",
+      "a": "In a vault at KFC's headquarters in Louisville, Kentucky."
+    },
+    {
+      "q": "Does KFC use MSG?",
+      "a": "Yes. KFC confirmed it uses MSG in its Original Recipe chicken."
+    }
   ],
-
   "internal_links": [
-    { "label": "KFC Menu With Prices", "slug": "kfc-menu" },
-    { "label": "Who Owns KFC?", "slug": "who-owns-kfc" },
-    { "label": "Popeyes Menu With Prices", "slug": "popeyes-menu" }
+    {
+      "label": "KFC Menu With Prices",
+      "slug": "kfc-menu"
+    },
+    {
+      "label": "Who Owns KFC?",
+      "slug": "who-owns-kfc"
+    },
+    {
+      "label": "Popeyes Menu With Prices",
+      "slug": "popeyes-menu"
+    }
   ],
-
   "_data_notes": {
-    "fact_source": "KFC '11 herbs and spices' = Colonel Sanders's secret Original Recipe blend; kept a guarded trade secret, never officially confirmed; recipe-protection measures; rumored ingredients unverified. Consistent with the KFC menu page.",
-    "accuracy": "Deliberately does NOT present any leaked/guessed recipe as fact; frames rumors as unconfirmed. Not time-sensitive.",
-    "keyword_notes": "Volume ~4.4k, strong curiosity + PAA. Paired with the ownership guide and the KFC menu page."
-  }
+    "fact_source": "2016 Tribune story: Ledington 67, Corbin, Claudia's will, list and amounts, backtracking, white pepper, garage roof, MSG/Accent test and KFC MSG confirmation, KFC 'not accurate': Fortune, Time, CBC, Dallas News, Yahoo, Malay Mail, AJC/Tribune test kitchen. Two suppliers: Fortune. 1939 per KFC site: Daily Dot. Vault in Louisville: widely reported. Pan-frying 30 min, pressure frying, Marion-Kay 99-X, Ozersky, Dave Thomas: Wikipedia (Original Recipe). Copycat method: standard; temps hedged.",
+    "accuracy": "Recipe framed as unconfirmed.",
+    "keyword_notes": "kfc 11 herbs and spices."
+  },
+  "intro": "KFC 11 herbs and spices are the most famous secret seasoning in fast food, created by Colonel Harland Sanders for his Original Recipe chicken. KFC has never published the blend, but in 2016 a handwritten list surfaced that many cooks believe comes very close."
 }
